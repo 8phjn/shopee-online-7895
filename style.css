@@ -1,0 +1,58 @@
+/* หน้า login และ register */
+#login-page, #register-page {
+  margin: 50px auto;
+  padding: 40px 20px;
+  width: 350px;
+  background: rgba(255,255,255,0.1); /* ใส่ความโปร่งใส */
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+  backdrop-filter: blur(10px); /* เบลอพื้นหลัง */
+  color: white;
+  position: relative;
+  z-index: 1;
+}
+
+/* พื้นหลังเต็มหน้าจอ */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1f1c2c, #928dab); /* gradient เท่ๆ */
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* input & button ปรับสไตล์ */
+input {
+  display: block;
+  margin: 15px auto;
+  padding: 10px;
+  width: 90%;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 15px auto;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  background: #ff4b2b;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff416c;
+}
+
+span {
+  color: #00ffff;
+  cursor: pointer;
+  text-decoration: underline;
+}
